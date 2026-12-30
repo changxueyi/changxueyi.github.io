@@ -1,14 +1,14 @@
 ---
-title: "高性价比人生指南 · 631 条建议（点击进入）"
+title: "高性价比人生指南 · 786 条建议（点击进入）"
 date: 2023-11-02
 categories: [生活随笔]
 tags: [生活指南]
 link: https://changxueyi.github.io/how-to-live-better/
-excerpt: "按性价比排序的人生指南：631 条建议，覆盖长寿防病、意外急救、省钱理财、防骗与法律红线、失业兜底、创业风险、恋爱婚育、出国与技能。点击标题直接进入完整站点。"
+excerpt: "35 节、786 条建议，涵盖健康、理财、防骗、就业、婚育和灾害避险。可以按花费、时间、毅力和证据等级筛选。"
 ---
 
-这是一个独立的在线站点，按性价比排序整理了 631 条人生建议，每条都写明成本、收益、证据等级和原始出处，可以按「钱 / 时间 / 毅力」三个维度筛选。
+每条建议都列出了成本、收益、证据等级和原始出处。比如，遇到暴雨内涝、山洪或大范围停电该怎么办？可以从[第 35 节《大灾难：准备到什么程度划算》](https://changxueyi.github.io/how-to-live-better/?sec=35#sec-35)读起。
 
 👉 点击进入：<https://changxueyi.github.io/how-to-live-better/>
 
-> 内容复刻自开源项目 [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)，遵循 CC BY 4.0 署名协议。
+> 原作：刘宇航《[高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter)》，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可转载。
